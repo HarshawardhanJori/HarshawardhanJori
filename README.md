@@ -1,75 +1,58 @@
 # Hi, I'm Harshawardhan 👋
 
-💻 Computer Engineering Graduate | Full-Stack Developer | AI & Data Enthusiast
+💻 Computer Engineering Graduate | Data Analytics | Full-Stack Development
+
+I'm a Computer Engineering graduate interested in **Data Analytics, Software Development, and AI**.  
+I enjoy building applications, analyzing data, and turning problems into practical solutions.
 
 ---
 
 ## 🚀 Projects
 
-### 🔹 Aartha_Mantra
+### 📊 Customer Churn Analysis
 
-- Full-stack MERN application for managing trades and portfolio
-- Responsive dashboard built with Material UI
-- REST APIs for handling user data and transactions
-- MongoDB-based data management
+- Analyzed **7,043 telecom customer records** using Python and SQL.
+- Identified customer segments associated with higher churn and retention.
+- Built an interactive **Power BI dashboard** with KPIs, churn analysis, and recommendations.
 
-### 🔹 AI Code Reviewer
+### 🤖 AI Code Reviewer
 
-- AI-powered code review platform built using React.js, Node.js and Express.js
-- Integrated Google Gemini API for automated JavaScript code analysis
-- Provides suggestions for code quality, improvements and best practices
-- Built REST API communication between the React frontend and Express backend
-- Implemented a code editor with syntax highlighting and Markdown-based AI responses
+- AI-powered code review platform built with **React.js, Node.js, and Express.js**.
+- Integrated **Google Gemini API** for automated JavaScript code analysis.
+- Provides code improvement suggestions, best practices, and AI-generated feedback.
 
----
+### 📈 Aartha_Mantra
 
-## 🛠️ Tech Stack
-
-### Languages
-- Java
-- JavaScript
-- SQL
-- Python
-
-### Frontend
-- React.js
-- HTML
-- CSS
-- Tailwind CSS
-- Material UI
-
-### Backend
-- Node.js
-- Express.js
-
-### Databases
-- MongoDB
-- MySQL
-
-### Data & AI
-- Pandas
-- NumPy
-- Matplotlib
-- Google Gemini API
-
-### Tools
-- Git
-- GitHub
-- VS Code
+- Full-stack **MERN application** for managing trades and investment portfolios.
+- Built responsive dashboards using **Material UI**.
+- Developed REST APIs and MongoDB-based data management.
 
 ---
 
-## 📌 Currently Learning
+## 🛠️ Skills
 
-- Data Analytics
-- Machine Learning
-- Generative AI
-- SQL
-- Data Visualization
+**Languages:**  
+Java • JavaScript • Python • SQL
+
+**Data Analytics:**  
+Pandas • NumPy • Matplotlib • Power BI
+
+**Frontend:**  
+React.js • HTML • CSS • Tailwind CSS • Material UI
+
+**Backend:**  
+Node.js • Express.js • REST APIs
+
+**Databases:**  
+MongoDB • MySQL • SQLite
+
+**Tools:**  
+Git • GitHub • VS Code
 
 ---
 
-## 📫 Contact
+## 📫 Connect With Me
 
-- Email: [joriharshwardhan@gmail.com](mailto:joriharshwardhan@gmail.com)
-- GitHub: [HarshawardhanJori](https://github.com/HarshawardhanJori)
+- 📧 Email: joriharshwardhan@gmail.com
+- 💼 LinkedIn: [Harshawardhan Jori](YOUR_LINKEDIN_URL)
+- 🐙 GitHub: [HarshawardhanJori](https://github.com/HarshawardhanJori)
