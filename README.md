@@ -29,7 +29,7 @@ I enjoy building applications, analyzing data, and turning problems into practic
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Tech Stack 
 
 **Languages:**  
 Java • JavaScript • Python • SQL
